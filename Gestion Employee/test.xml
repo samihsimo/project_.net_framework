@@ -1,0 +1,110 @@
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="dept">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="deptno" type="xs:int" minOccurs="0" />
+                <xs:element name="nodept" type="xs:string" minOccurs="0" />
+                <xs:element name="location" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="emp">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="empno" type="xs:int" minOccurs="0" />
+                <xs:element name="nom" type="xs:string" minOccurs="0" />
+                <xs:element name="commission" type="xs:int" minOccurs="0" />
+                <xs:element name="Fonction" type="xs:string" minOccurs="0" />
+                <xs:element name="mgr" type="xs:int" minOccurs="0" />
+                <xs:element name="deptno" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <dept>
+    <deptno>1</deptno>
+    <nodept>aaa232</nodept>
+    <location />
+  </dept>
+  <dept>
+    <deptno>2</deptno>
+    <nodept>aaaa</nodept>
+    <location />
+  </dept>
+  <dept>
+    <deptno>3</deptno>
+    <nodept>ccc</nodept>
+  </dept>
+  <dept>
+    <deptno>4</deptno>
+    <nodept>ddd</nodept>
+  </dept>
+  <dept>
+    <deptno>8</deptno>
+    <nodept>hhhhhh</nodept>
+    <location>Stock</location>
+  </dept>
+  <dept>
+    <deptno>9</deptno>
+    <nodept>MAGHFOUR</nodept>
+    <location>565656</location>
+  </dept>
+  <dept>
+    <deptno>10</deptno>
+    <nodept>test</nodept>
+    <location>test</location>
+  </dept>
+  <emp>
+    <empno>1</empno>
+    <nom>aaa</nom>
+    <commission>23</commission>
+    <Fonction>aaa</Fonction>
+    <deptno>1</deptno>
+  </emp>
+  <emp>
+    <empno>2</empno>
+    <nom>bbb</nom>
+    <Fonction>bbb</Fonction>
+    <mgr>1</mgr>
+    <deptno>2</deptno>
+  </emp>
+  <emp>
+    <empno>3</empno>
+    <nom>ccc</nom>
+    <commission>10000</commission>
+    <Fonction />
+    <mgr>2</mgr>
+    <deptno>1</deptno>
+  </emp>
+  <emp>
+    <empno>5</empno>
+    <nom>eee</nom>
+    <commission>500</commission>
+    <Fonction>eee</Fonction>
+    <mgr>3</mgr>
+    <deptno>3</deptno>
+  </emp>
+  <emp>
+    <empno>7</empno>
+    <nom>ggg</nom>
+    <commission>1200</commission>
+    <Fonction>ggg</Fonction>
+    <mgr>3</mgr>
+    <deptno>1</deptno>
+  </emp>
+  <emp>
+    <empno>8</empno>
+    <nom>hhh</nom>
+    <commission>5400</commission>
+    <Fonction>hhh</Fonction>
+    <mgr>2</mgr>
+    <deptno>1</deptno>
+  </emp>
+</NewDataSet>

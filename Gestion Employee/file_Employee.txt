@@ -1,0 +1,10 @@
+Date: 12-02-2019 10:27
+Numéro Employée: 1 | Nom: aaa | Commission: 23 | Fonction: aaa | MGR:  | DEPT N°: 1
+------------------------------------------
+Numéro Employée: 2 | Nom: bbb | Commission:  | Fonction: bbb | MGR: 1 | DEPT N°: 2
+------------------------------------------
+Date: 12-02-2019 10:27
+Numéro Employée: 3 | Nom: ccc | Commission: 10000 | Fonction:  | MGR: 2 | DEPT N°: 1
+------------------------------------------
+Numéro Employée: 5 | Nom: eee | Commission: 500 | Fonction: eee | MGR: 3 | DEPT N°: 3
+------------------------------------------

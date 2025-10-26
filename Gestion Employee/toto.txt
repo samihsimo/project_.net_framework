@@ -1,0 +1,7 @@
+le num est :1 le nom est: eee SS               la localité est: ee                  ++++++++++++++++++++++++++++
+le num est :2 le nom est: test                 la localité est: test                ++++++++++++++++++++++++++++
+le num est :4 le nom est: dddd                 la localité est: tanger              ++++++++++++++++++++++++++++
+le num est :1 le nom est: eee SS               la localité est: ee                  ++++++++++++++++++++++++++++
+le num est :4 le nom est: dddd                 la localité est: tanger              ++++++++++++++++++++++++++++
+le num est :17 le nom est: math                 la localité est: fes                 ++++++++++++++++++++++++++++
+le num est :22 le nom est: MEDECINE45           la localité est: FES                 ++++++++++++++++++++++++++++
