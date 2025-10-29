@@ -8,7 +8,7 @@ using System.Web.UI.WebControls;
 namespace Gestion_Employee
 {
     public partial class WebForm9 : System.Web.UI.Page
-    { string chaine="server=.;database=fadilizakaria;trusted_connection=true";
+    { string chaine="server=.;database=emploedb;trusted_connection=true";
         protected void Page_Load(object sender, EventArgs e)
         {
             if(!IsPostBack)

@@ -10,7 +10,7 @@ namespace Gestion_Employee
 {
     public partial class SupprimerDepartement : System.Web.UI.Page
     {
-        string ConnectionString = "Data Source=.;Initial Catalog=fadilizakaria;Integrated Security=True";
+        string ConnectionString = "Data Source=.;Initial Catalog=emploieDB;Integrated Security=True";
 
         void ChargerGridView_UsingDataSource()
         {

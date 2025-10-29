@@ -10,7 +10,7 @@ namespace Gestion_Employee
 {
     public partial class FooterGridView : System.Web.UI.Page
     {
-        SqlConnection connection = new SqlConnection("Data Source=.;Initial Catalog=fadilizakaria;Integrated Security=True");
+        SqlConnection connection = new SqlConnection("Data Source=.;Initial Catalog=emploieDB;Integrated Security=True");
         protected void Page_Load(object sender, EventArgs e)
         {
             if(!Page.IsPostBack)

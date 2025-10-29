@@ -14,7 +14,7 @@ namespace Gestion_Employee
         {
             if (!IsPostBack)
             {
-                SqlDataSource source = new SqlDataSource("server =.; database = fadilizakaria; trusted_connection = true", "select * from dept");
+                SqlDataSource source = new SqlDataSource("server =.; database = emploieDB; trusted_connection = true", "select * from dept");
                 DataGrid1.DataSource = source;
                 DataGrid1.DataBind();
 
@@ -26,7 +26,7 @@ namespace Gestion_Employee
         {
             // Response.Write(DataGrid1.DataKeys[DataGrid1.SelectedIndex]);
             SqlDataSource ff = new SqlDataSource();
-            ff.ConnectionString = "Data Source=.;Initial Catalog=fadilizakaria;Integrated Security=True";
+            ff.ConnectionString = "Data Source=.;Initial Catalog=emploieDB;Integrated Security=True";
             ff.SelectCommand = "select * from emp where deptno=" + DataGrid1.DataKeys[DataGrid1.SelectedIndex];
             DataGrid2.DataSource = ff;
             DataGrid2.DataBind();

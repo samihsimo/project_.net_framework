@@ -11,11 +11,11 @@ namespace Gestion_Employee
 {
     public partial class _203_maj_dept : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=.;database=emploieDB;trusted_connection=true";
         protected void charger() {
             navigate(false);
             SqlDataSource source = new SqlDataSource();
-            source.ConnectionString = "server=.;database=fadilizakaria;trusted_connection=true";
+            source.ConnectionString = "server=.;database=emploieDB;trusted_connection=true";
 
             source.SelectCommand = "select * from dept";
             gridDepartement.DataSource = source;

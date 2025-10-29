@@ -10,17 +10,17 @@ using System.Data.SqlClient;
 namespace Gestion_Employee
 {
     public partial class _202WebForm2 : System.Web.UI.Page
-    { string chaine = "server=(local);database=fadilizakaria;trusted_connection=true";
+    { string chaine = "server=(local);database=emploieDB;trusted_connection=true";
         protected void vider() {
             txtLocation.Text = txtNoDepartmenet.Text = txtNomDept.Text = "";
         }
 
         protected void  charger()
         {
-            SqlDataSource source = new SqlDataSource("server=(local);database=fadilizakaria;trusted_connection=true", "select * from dept");
+            SqlDataSource source = new SqlDataSource("server=(local);database=emploieDB;trusted_connection=true", "select * from dept");
             gridDepartement.DataSource = source;
             gridDepartement.DataBind();
-            SqlDataSource source1 = new SqlDataSource("server=(local);database=fadilizakaria;trusted_connection=true", "select * from dept");
+            SqlDataSource source1 = new SqlDataSource("server=(local);database=emploieDB;trusted_connection=true", "select * from dept");
             GridView1.DataSource = source;
             GridView1.DataBind();
 
@@ -298,7 +298,7 @@ namespace Gestion_Employee
             }
             finally
             {
-                SqlDataSource source1 = new SqlDataSource("server=(local);database=fadilizakaria;trusted_connection=true", "select * from dept");
+                SqlDataSource source1 = new SqlDataSource("server=(local);database=emploieDB;trusted_connection=true", "select * from dept");
                 GridView1.DataSource = source1;
                 GridView1.DataBind();
             }

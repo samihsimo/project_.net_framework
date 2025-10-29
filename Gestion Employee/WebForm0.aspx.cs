@@ -22,7 +22,7 @@ namespace Gestion_Employee
                 // TODO: Update the ConnectionString and CommandText values for your application
 
 
-                SqlDataSource liste = new SqlDataSource("server=.\\SQLEXPRESS;database=fadilizakaria;trusted_connection=true", "select * from dept");
+                SqlDataSource liste = new SqlDataSource("server=.\\SQLEXPRESS;database=emploedb;trusted_connection=true", "select * from dept");
                 DropDownList2.DataSource = liste;
                 DropDownList2.DataTextField = "ndep";
                 DropDownList2.DataValueField = "deptno";
@@ -41,7 +41,7 @@ namespace Gestion_Employee
         protected void DropDownList2_SelectedIndexChanged(object sender, EventArgs e)
         {
             Response.Write(DropDownList2.SelectedIndex);
-            //SqlDataSource source = new SqlDataSource("server=.\\SQLEXPRESS;database=fadilizakaria;trusted_connection=true", "select * from emp where deptno="+int.Parse(DropDownList2.SelectedValue));
+            //SqlDataSource source = new SqlDataSource("server=.\\SQLEXPRESS;database=emploedb;trusted_connection=true", "select * from emp where deptno="+int.Parse(DropDownList2.SelectedValue));
             //DataGrid2.DataSource = source;
             //DataGrid2.DataBind();
 

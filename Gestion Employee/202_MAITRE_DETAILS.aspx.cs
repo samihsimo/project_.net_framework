@@ -11,7 +11,7 @@ namespace Gestion_Employee
 {
     public partial class _202_MAITRE_DETAILS : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=.;database=emploieDB;trusted_connection=true";
          void charger()
         {
             SqlDataSource source = new SqlDataSource(chaine, "select * from dept");

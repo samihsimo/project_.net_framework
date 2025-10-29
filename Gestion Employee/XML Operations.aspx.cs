@@ -13,7 +13,7 @@ namespace Gestion_Employee
     public partial class XML_Operations : System.Web.UI.Page
     {
         static DataSet Ds;
-        SqlConnection connection = new SqlConnection("Data Source=.;Initial Catalog=fadilizakaria;Integrated Security=True");
+        SqlConnection connection = new SqlConnection("Data Source=.;Initial Catalog=emploedb;Integrated Security=True");
 
         protected void Page_Load(object sender, EventArgs e)
         {

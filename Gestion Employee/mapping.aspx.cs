@@ -11,7 +11,7 @@ namespace Gestion_Employee
 {
     public partial class mapping : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=.;database=emploieDB;trusted_connection=true";
 
 
         public void charger()

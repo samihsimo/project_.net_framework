@@ -12,7 +12,7 @@ namespace Gestion_Employee
 {
     public partial class _202_authentification : System.Web.UI.Page
     {
-        string chaine = "server=(local);database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=(local);database=emploieDB;trusted_connection=true";
 
         protected void Page_Load(object sender, EventArgs e)
         {

@@ -13,7 +13,7 @@ namespace Gestion_Employee
     {
         SqlDataReader reader;
 
-        SqlConnection Connection = new SqlConnection("data source = .; database = fadilizakaria; Integrated Security = true");
+        SqlConnection Connection = new SqlConnection("data source = .; database = emploieDB; Integrated Security = true");
         SqlCommand cmd;
         SqlDataSource source = new SqlDataSource();
 

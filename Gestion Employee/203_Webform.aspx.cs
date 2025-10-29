@@ -18,7 +18,7 @@ namespace Gestion_Employee
             {
                 if (!IsPostBack)
                 {
-                    SqlDataSource source = new SqlDataSource("server =.; database = fadilizakaria; trusted_connection = true", "select * from dept");
+                    SqlDataSource source = new SqlDataSource("server =.; database = emploieDB; trusted_connection = true", "select * from dept");
                 DropDownList2.DataSource = source;
                 DropDownList2.DataTextField = "ndep";
                 DropDownList2.DataValueField= "deptno";
@@ -39,7 +39,7 @@ namespace Gestion_Employee
         {
             if (DropDownList2.SelectedIndex != 0)
             {
-                SqlDataSource source1 = new SqlDataSource("server =.; database = fadilizakaria; trusted_connection = true", "select * from emp where  deptno=" + int.Parse(DropDownList2.SelectedValue));
+                SqlDataSource source1 = new SqlDataSource("server =.; database = emploieDB; trusted_connection = true", "select * from emp where  deptno=" + int.Parse(DropDownList2.SelectedValue));
 
                 DataGrid1.DataSource = source1;
                 DataGrid1.DataBind();

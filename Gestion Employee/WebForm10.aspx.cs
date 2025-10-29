@@ -11,7 +11,7 @@ namespace Gestion_Employee
 {
     public partial class WebForm10 : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true;";
+        string chaine = "server=.;database=emploedb;trusted_connection=true;";
 
         void charger3()
         {

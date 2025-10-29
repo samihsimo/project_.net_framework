@@ -12,7 +12,7 @@ namespace Gestion_Employee
 {
     public partial class maj_dept_conn : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=.;database=emploieDB;trusted_connection=true";
         protected void Page_Load(object sender, EventArgs e)
         {
             //if

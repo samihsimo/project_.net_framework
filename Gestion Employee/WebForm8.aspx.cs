@@ -14,7 +14,7 @@ namespace Gestion_Employee
         void Page_Load(object sender, EventArgs e)
         {
 
-            string ConnectionString = "server=(local);database=fadilizakaria;trusted_connection=true";
+            string ConnectionString = "server=(local);database=emploedb;trusted_connection=true";
             string CommandText = "select * from dept";
 
             SqlConnection myConnection = new SqlConnection(ConnectionString);

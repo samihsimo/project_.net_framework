@@ -11,12 +11,12 @@ namespace Gestion_Employee
 {
     public partial class MAJ_emp : System.Web.UI.Page
     {
-        string chaine = "server=.;database=fadilizakaria;trusted_connection=true";
+        string chaine = "server=.;database=emploieDB;trusted_connection=true";
         protected void charger()
         {
 
-            SqlDataSource source = new SqlDataSource("server=.;database=fadilizakaria;trusted_connection=true", "select * from emp");
-            //source.ConnectionString = "server=.;database=fadilizakaria;trusted_connection=true";
+            SqlDataSource source = new SqlDataSource("server=.;database=emploieDB;trusted_connection=true", "select * from emp");
+            //source.ConnectionString = "server=.;database=emploieDB;trusted_connection=true";
 
             //source.SelectCommand = "select * from emp";
             GridView1.DataSource = source;

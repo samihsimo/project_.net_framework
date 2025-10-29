@@ -15,7 +15,7 @@ namespace Gestion_Employee
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            Connection = new SqlConnection("Data Source=.;Initial Catalog=fadilizakaria;Integrated Security=True");
+            Connection = new SqlConnection("Data Source=.;Initial Catalog=emploieDB;Integrated Security=True");
 
         }
 
